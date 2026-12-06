@@ -16,7 +16,7 @@ repositories {
 
 dependencies {
     compileOnly(libs.paper.api)
-    paperLibrary(libs.daisylib)
+    compileOnly(libs.daisylib)
 }
 
 group = "uk.firedev"
