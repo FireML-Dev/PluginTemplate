@@ -1,7 +1,7 @@
 [libraries]
 # compileOnly
 paper-api = "io.papermc.paper:paper-api:26.3.build.+"
-daisylib = "uk.firedev:DaisyLib-Plugin:4.5-SNAPSHOT"
+daisylib = "uk.firedev:DaisyLib-Plugin:4.8-SNAPSHOT"
 
 # implementation
 
